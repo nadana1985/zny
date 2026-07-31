@@ -1,0 +1,210 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project": "Zen N Youniq Revamp Engine",
+  "version": "2.1.0",
+  "domain": "zny.co.in",
+  "lastUpdated": "2026-07-31T08:56:00+05:30",
+  "strictExecutionRules": {
+    "noUnanchoredRouting": true,
+    "enforceDesignTokens": true,
+    "requireExplicitVerification": true,
+    "forbiddenPatterns": [
+      "direct_cart_checkout",
+      "monolithic_wix_gallery",
+      "hardcoded_static_pixel_offsets",
+      "unscoped_global_state_mutations"
+    ]
+  },
+  "designSystem": {
+    "themeModes": ["obsidian_velvet_dark", "silk_alabaster_light"],
+    "colors": {
+      "primary": "#0B0914",
+      "secondary": "#E8E4F0",
+      "accentGold": "#E6C587",
+      "emeraldGlow": "#0B1D16",
+      "indigoGlow": "#0E0C1C",
+      "textPrimary": "#FBF9F5"
+    },
+    "typography": {
+      "headline": "Playfair Display Variable",
+      "subheadline": "EB Garamond / Cinzel",
+      "body": "Helvetica Neue / Arial",
+      "metadata": "JetBrains Mono"
+    }
+  },
+  "dataSources": {
+    "extractedCatalog": "F:/Prabhu website/extracted_website_content.md",
+    "taskSheet": "F:/Prabhu website/REVAMP_TASK_SHEET.md",
+    "animationMatrix": "F:/Prabhu website/PAGE_RESPECTIVE_ANIMATIONS.md",
+    "rendersCatalog": "F:/Prabhu website/NEXT_GEN_RENDERS_CATALOG.md",
+    "pageBlueprintsDir": "F:/Prabhu website/revamp-pages/"
+  },
+  "nodes": [
+    {
+      "id": "page_01_homepage",
+      "route": "/",
+      "blueprint": "F:/Prabhu website/revamp-pages/01_homepage.md",
+      "renderAsset": "C:/Users/USER/.gemini/antigravity/brain/13ecf712-337b-4242-a107-505d9a8ba631/executive_hamper_render_1785468099443.jpg",
+      "components": ["Header", "HeroShaderCanvas", "LiveFilterCard", "ClientLogoTicker", "BentoGrid", "Footer"],
+      "motion": ["WebGL_Silk_Shader", "Staggered_Spring_Bento", "Cursor_3D_Parallax"]
+    },
+    {
+      "id": "page_02_about_us",
+      "route": "/about",
+      "blueprint": "F:/Prabhu website/revamp-pages/02_about_us.md",
+      "components": ["Header", "EditorialStoryHeader", "PillarsFlipCards", "ArtisanMap", "RibbonVideoCanvas", "Footer"],
+      "motion": ["Kinetic_Serif_Unroll", "3D_180deg_Card_Flip"]
+    },
+    {
+      "id": "page_03_our_curations",
+      "route": "/our-curations",
+      "blueprint": "F:/Prabhu website/revamp-pages/03_our_curations.md",
+      "renderAsset": "C:/Users/USER/.gemini/antigravity/brain/13ecf712-337b-4242-a107-505d9a8ba631/executive_hamper_render_1785468099443.jpg",
+      "components": ["Header", "CurationsFilterTabs", "HamperBuilderWizard", "MasonryGrid3D", "Footer"],
+      "motion": ["Masonry_Reshuffle_Flip", "Layered_Box_Assembly"]
+    },
+    {
+      "id": "page_04_eco_friendly",
+      "route": "/eco-friendly",
+      "blueprint": "F:/Prabhu website/revamp-pages/04_eco_friendly.md",
+      "renderAsset": "C:/Users/USER/.gemini/antigravity/brain/13ecf712-337b-4242-a107-505d9a8ba631/eco_bamboo_kit_render_1785468117078.jpg",
+      "components": ["Header", "EsgImpactCounter", "ProductSpinner3D", "SustainableGrid", "EsgCertificateDrawer", "Footer"],
+      "motion": ["SVG_Vine_Growth_Path", "Inertia_3D_Spinner_Drag", "Odometer_Counter"]
+    },
+    {
+      "id": "page_05_electronics",
+      "route": "/electronics",
+      "blueprint": "F:/Prabhu website/revamp-pages/05_electronics.md",
+      "renderAsset": "C:/Users/USER/.gemini/antigravity/brain/13ecf712-337b-4242-a107-505d9a8ba631/laser_tech_render_1785468134651.jpg",
+      "components": ["Header", "LogoEngraverStudio3D", "TechTaxonomyGrid", "TechSpecDrawer", "Footer"],
+      "motion": ["Neon_Laser_Scan_Shader", "Spring_Spec_Drawer"]
+    },
+    {
+      "id": "page_06_accessories",
+      "route": "/accessories",
+      "blueprint": "F:/Prabhu website/revamp-pages/06_accessories.md",
+      "components": ["Header", "MaterialSwatchSwitcher", "AccessoriesGrid", "MagnifyingLens", "Footer"],
+      "motion": ["Material_Texture_Crossfade", "Cursor_Magnifying_Lens"]
+    },
+    {
+      "id": "page_07_clothing",
+      "route": "/clothing",
+      "blueprint": "F:/Prabhu website/revamp-pages/07_clothing.md",
+      "renderAsset": "C:/Users/USER/.gemini/antigravity/brain/13ecf712-337b-4242-a107-505d9a8ba631/apparel_hoodie_render_1785468151113.jpg",
+      "components": ["Header", "GarmentCustomizer3D", "GsmDensitySlider", "SizeMatrixModal", "Footer"],
+      "motion": ["3D_Mannequin_Turntable", "Cloth_Fold_Shadow_Snap"]
+    },
+    {
+      "id": "page_08_boxes_bags_trays",
+      "route": "/boxes-bags-trays",
+      "blueprint": "F:/Prabhu website/revamp-pages/08_boxes_bags_trays.md",
+      "components": ["Header", "UnboxingBuilder3D", "PackagingCatalogGrid", "RibbonFoilSelector", "Footer"],
+      "motion": ["3D_Lid_Lift_Ribbon_Untie", "Foil_Reflection_Shimmer"]
+    },
+    {
+      "id": "page_09_food_and_confectionery",
+      "route": "/food-and-confectionery-1",
+      "blueprint": "F:/Prabhu website/revamp-pages/09_food_and_confectionery.md",
+      "renderAsset": "C:/Users/USER/.gemini/antigravity/brain/13ecf712-337b-4242-a107-505d9a8ba631/gourmet_sweets_render_1785468167436.jpg",
+      "components": ["Header", "DietaryFilterChips", "GourmetTinCustomizer", "FssaiBadgeBar", "Footer"],
+      "motion": ["Particle_Cocoa_Dust", "Dietary_Chip_Bounce"]
+    },
+    {
+      "id": "page_10_self_care",
+      "route": "/self-care-1",
+      "blueprint": "F:/Prabhu website/revamp-pages/10_self_care.md",
+      "renderAsset": "C:/Users/USER/.gemini/antigravity/brain/13ecf712-337b-4242-a107-505d9a8ba631/self_care_render_1785468181320.jpg",
+      "components": ["Header", "AromatherapyMoodSelector", "WellnessGrid", "ArtisanCreatorSpotlight", "Footer"],
+      "motion": ["Water_Ripple_Canvas_Shader", "Ambient_Mist_Fog"]
+    },
+    {
+      "id": "page_11_others",
+      "route": "/others",
+      "blueprint": "F:/Prabhu website/revamp-pages/11_others.md",
+      "components": ["Header", "DeskSceneVisualizer", "LifestyleDecorGrid", "Footer"],
+      "motion": ["Procedural_Candle_Flicker", "Desk_Magnetic_Snap"]
+    },
+    {
+      "id": "page_12_contact",
+      "route": "/contact",
+      "blueprint": "F:/Prabhu website/revamp-pages/12_contact.md",
+      "components": ["Header", "RfqWizard4Step", "BrandDeckUploader", "WhatsAppExportButton", "Footer"],
+      "motion": ["Horizontal_Wizard_Slide", "Submit_Confetti_Burst"]
+    },
+    {
+      "id": "page_13_portfolio_gallery",
+      "route": "/portfolio",
+      "blueprint": "F:/Prabhu website/revamp-pages/13_portfolio.md",
+      "components": ["Header", "ClientCaseStudiesGrid", "BeforeAfterBrandShowcase", "Footer"],
+      "motion": ["Filter_Masonry_Shift", "CaseStudy_Modal_Zoom"]
+    },
+    {
+      "id": "page_14_terms_and_conditions",
+      "route": "/terms",
+      "blueprint": "F:/Prabhu website/revamp-pages/14_terms.md",
+      "components": ["Header", "MoqPolicyAccordion", "LeadTimeTable", "Footer"],
+      "motion": ["Smooth_Accordion_Expand"]
+    },
+    {
+      "id": "node_15_zen_choice_link_portal",
+      "route": "/recipient/claim/[token]",
+      "components": ["BrandedRecipientUnboxingView", "GiftSelectionGrid", "EcoCauseDonationToggle", "AddressSubmitForm"],
+      "motion": ["Unboxing_Ribbon_Untie_3D", "Option_Select_Card_Scale"]
+    },
+    {
+      "id": "node_16_enterprise_bulk_order_csv",
+      "route": "/enterprise/bulk-upload",
+      "components": ["Header", "CsvDragDropUploader", "AddressValidatorGrid", "BulkOrderCheckoutState", "Footer"],
+      "motion": ["Upload_Progress_Bar", "Row_Validation_Slide"]
+    },
+    {
+      "id": "node_17_zen_ai_concierge_api",
+      "route": "/api/ai/concierge",
+      "components": ["PromptParserEngine", "VercelAiSdkBridge", "PdfProposalGenerator"],
+      "motion": []
+    },
+    {
+      "id": "node_18_realtime_logo_engraver_canvas",
+      "route": "/api/canvas/engrave",
+      "components": ["ThreeJsEngraverWorker", "SvgVectorNormalizer", "TextureBakeEngine"],
+      "motion": []
+    },
+    {
+      "id": "node_19_rfq_pdf_generator_api",
+      "route": "/api/rfq/generate-proposal",
+      "components": ["PuppeteerPdfCompiler", "SlideDeckTemplateEngine"],
+      "motion": []
+    },
+    {
+      "id": "node_20_whatsapp_concierge_gateway",
+      "route": "/api/whatsapp/connect",
+      "components": ["WhatsAppBusinessApiBridge", "InstantQuotePayloadBuilder"],
+      "motion": []
+    }
+  ],
+  "edges": [
+    { "from": "page_01_homepage", "to": "page_02_about_us", "label": "Brand Narrative Flow" },
+    { "from": "page_01_homepage", "to": "page_03_our_curations", "label": "Explore Catalog Flow" },
+    { "from": "page_01_homepage", "to": "page_13_portfolio_gallery", "label": "Social Proof Portfolio" },
+    { "from": "page_01_homepage", "to": "page_12_contact", "label": "Direct RFQ Quote Flow" },
+    { "from": "page_03_our_curations", "to": "page_04_eco_friendly", "label": "Category Route" },
+    { "from": "page_03_our_curations", "to": "page_05_electronics", "label": "Category Route" },
+    { "from": "page_03_our_curations", "to": "page_06_accessories", "label": "Category Route" },
+    { "from": "page_03_our_curations", "to": "page_07_clothing", "label": "Category Route" },
+    { "from": "page_03_our_curations", "to": "page_08_boxes_bags_trays", "label": "Category Route" },
+    { "from": "page_03_our_curations", "to": "page_09_food_and_confectionery", "label": "Category Route" },
+    { "from": "page_03_our_curations", "to": "page_10_self_care", "label": "Category Route" },
+    { "from": "page_03_our_curations", "to": "page_11_others", "label": "Category Route" },
+    { "from": "page_12_contact", "to": "node_17_zen_ai_concierge_api", "label": "AI Quote Parsing" },
+    { "from": "page_12_contact", "to": "node_19_rfq_pdf_generator_api", "label": "PDF Proposal Generation" },
+    { "from": "page_12_contact", "to": "node_20_whatsapp_concierge_gateway", "label": "WhatsApp Quote Bridge" },
+    { "from": "page_05_electronics", "to": "node_18_realtime_logo_engraver_canvas", "label": "3D Laser Render Worker" },
+    { "from": "node_15_zen_choice_link_portal", "to": "node_16_enterprise_bulk_order_csv", "label": "Bulk Shipping Address Validation" }
+  ],
+  "agentRoles": {
+    "FrontendArchitect": "Enforces Next.js 15 App Router structure and design tokens.",
+    "Motion3DEngineer": "Manages WebGL shaders, Three.js logo engraver, and GSAP scroll triggers.",
+    "DataContentAgent": "Manages Sanity CMS schema and extracted catalog synchronization.",
+    "QAAuditAgent": "Runs Lighthouse 100 performance audits and mobile touch verification."
+  }
+}

@@ -1,0 +1,13 @@
+# Ignore everything by default
+/*
+
+# Allow .gitignore
+!.gitignore
+
+# Allow .agents directory and its contents
+!.agents/
+!.agents/**
+
+# Allow zny-revamp directory and its contents
+!zny-revamp/
+!zny-revamp/**

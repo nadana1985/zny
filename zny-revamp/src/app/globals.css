@@ -1,0 +1,284 @@
+@import "tailwindcss";
+
+/* ============================================
+   ZEN N YOUNIQ — GLOBAL DESIGN TOKENS
+   2026 Luxury Revamp Color System
+   ============================================ */
+
+:root {
+  /* Core Palette */
+  --zny-obsidian: #0B0914;
+  --zny-indigo: #0E0C1C;
+  --zny-lavender: #E8E4F0;
+  --zny-gold: #E6C587;
+  --zny-gold-dark: #C9A96E;
+  --zny-silk: #FBF9F5;
+  --zny-emerald: #0B1D16;
+  --zny-violet: #302352;
+  --zny-violet-light: #7C3AED;
+
+  /* Text Colors */
+  --zny-text-primary: #FBF9F5;
+  --zny-text-secondary: #9CA3AF;
+  --zny-text-muted: #6B7280;
+  --zny-text-dark: #1A1A1A;
+
+  /* Semantic */
+  --zny-bg: var(--zny-obsidian);
+  --zny-bg-card: rgba(14, 12, 28, 0.7);
+  --zny-bg-glass: rgba(232, 228, 240, 0.06);
+  --zny-border-glass: rgba(230, 197, 135, 0.15);
+  --zny-border-subtle: rgba(232, 228, 240, 0.08);
+
+  /* Shadows */
+  --zny-shadow-glow: 0 0 60px rgba(230, 197, 135, 0.08);
+  --zny-shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --zny-shadow-elevated: 0 20px 60px rgba(0, 0, 0, 0.6);
+
+  /* Spacing */
+  --zny-section-gap: 8rem;
+  --zny-container-max: 1280px;
+  --zny-container-padding: 1.5rem;
+
+  /* Transitions */
+  --zny-ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --zny-ease-smooth: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --zny-duration-fast: 200ms;
+  --zny-duration-normal: 400ms;
+  --zny-duration-slow: 800ms;
+}
+
+@theme inline {
+  --color-background: var(--zny-obsidian);
+  --color-foreground: var(--zny-silk);
+  --color-zny-obsidian: var(--zny-obsidian);
+  --color-zny-indigo: var(--zny-indigo);
+  --color-zny-lavender: var(--zny-lavender);
+  --color-zny-gold: var(--zny-gold);
+  --color-zny-gold-dark: var(--zny-gold-dark);
+  --color-zny-silk: var(--zny-silk);
+  --color-zny-emerald: var(--zny-emerald);
+  --color-zny-violet: var(--zny-violet);
+  --color-zny-violet-light: var(--zny-violet-light);
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-serif: var(--font-playfair);
+  --font-display: var(--font-playfair);
+  --font-mono: var(--font-jetbrains);
+}
+
+/* ============================================
+   BASE STYLES
+   ============================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: var(--zny-obsidian);
+  color: var(--zny-text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(230, 197, 135, 0.3);
+  color: var(--zny-silk);
+}
+
+/* ============================================
+   TYPOGRAPHY UTILITIES
+   ============================================ */
+
+.font-display {
+  font-family: var(--font-serif), 'Playfair Display', Georgia, serif;
+}
+
+.font-serif-body {
+  font-family: var(--font-serif), 'EB Garamond', Georgia, serif;
+}
+
+.font-mono-data {
+  font-family: var(--font-mono), 'JetBrains Mono', monospace;
+}
+
+/* ============================================
+   GLASSMORPHISM UTILITIES
+   ============================================ */
+
+.glass {
+  background: var(--zny-bg-glass);
+  backdrop-filter: blur(20px) saturate(1.5);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+  border: 1px solid var(--zny-border-glass);
+}
+
+.glass-strong {
+  background: rgba(14, 12, 28, 0.85);
+  backdrop-filter: blur(40px) saturate(1.8);
+  -webkit-backdrop-filter: blur(40px) saturate(1.8);
+  border: 1px solid rgba(230, 197, 135, 0.2);
+}
+
+.glass-lavender {
+  background: rgba(232, 228, 240, 0.08);
+  backdrop-filter: blur(24px) saturate(1.4);
+  -webkit-backdrop-filter: blur(24px) saturate(1.4);
+  border: 1px solid rgba(232, 228, 240, 0.12);
+}
+
+/* ============================================
+   GOLD GRADIENT TEXT
+   ============================================ */
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, var(--zny-gold) 0%, var(--zny-gold-dark) 50%, var(--zny-gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ============================================
+   ANIMATED GOLD UNDERLINE
+   ============================================ */
+
+.gold-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.gold-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--zny-gold), var(--zny-gold-dark), var(--zny-gold));
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--zny-duration-normal) var(--zny-ease-smooth);
+}
+
+.gold-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* ============================================
+   MARQUEE ANIMATION
+   ============================================ */
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+/* ============================================
+   SHIMMER ANIMATION
+   ============================================ */
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(230, 197, 135, 0.08) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* ============================================
+   FLOATING ANIMATION
+   ============================================ */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* ============================================
+   PULSE GLOW
+   ============================================ */
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(230, 197, 135, 0.1); }
+  50% { box-shadow: 0 0 40px rgba(230, 197, 135, 0.2); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* ============================================
+   SECTION SEPARATOR
+   ============================================ */
+
+.section-divider {
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--zny-gold), transparent);
+  margin: 0 auto;
+}
+
+/* ============================================
+   SCROLLBAR STYLING
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--zny-obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(230, 197, 135, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(230, 197, 135, 0.5);
+}
+
+/* ============================================
+   LENIS SMOOTH SCROLL OVERRIDES
+   ============================================ */
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+html.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
